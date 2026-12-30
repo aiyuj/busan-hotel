@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://busan-hotel.vercel.app/sitemap.xml
