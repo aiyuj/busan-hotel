@@ -6,3 +6,4 @@ out
 data/rooms.smoke.json
 tsconfig.tsbuildinfo
 .vercel
+.env*
